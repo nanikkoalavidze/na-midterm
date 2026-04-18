@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:gravity="center"
+    android:padding="20dp">
+
+    <EditText
+        android:id="@+id/na_edit_salary"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Salary"/>
+
+    <EditText
+        android:id="@+id/na_edit_rent"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Rent"/>
+
+    <EditText
+        android:id="@+id/na_edit_food"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Food"/>
+
+    <EditText
+        android:id="@+id/na_edit_name"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Name" />
+
+    <EditText
+        android:id="@+id/na_edit_surname"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Surname" />
+
+    <EditText
+        android:id="@+id/na_edit_month"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Birth Month (1-12)"
+        android:inputType="number" />
+
+    <EditText
+        android:id="@+id/na_edit_year"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Birth Year"
+        android:inputType="number" />
+    <Button
+        android:id="@+id/na_button_calculate"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Calculate"
+        android:layout_marginTop="40dp"/>
+</LinearLayout>
